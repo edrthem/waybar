@@ -29,8 +29,8 @@
 }
 
 #workspaces button.focused {
-    color: black;
-    background: yellow;
+    color: white;
+    background: #0071B0;
 }
 
 button {

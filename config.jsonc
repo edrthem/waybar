@@ -1,13 +1,13 @@
 {
-  "layer": "top",
-  "position": "top",
-  "spacing": 10,
-  "modules-left": ["sway/workspaces"],
-  "modules-center": ["clock"],
-  "modules-right": [
-    "tray",
-    "pulseaudio",
-    "backlight",
+    "layer": "top",
+    "position": "top",
+    "spacing": 10,
+    "modules-left": ["sway/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": [
+        "tray",
+        "pulseaudio",
+        "backlight",
     // "network",
     "cpu",
     "memory",
@@ -15,27 +15,27 @@
     "battery"
     // "custom/lock",
     // "custom/power"
-  ],
+    ],
 
-  "hyprland/workspaces": {
-    "format": "{icon}",
-    "format-icons": {
-      "active": "",
-      "default": ""
-    }
-  },
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "active": "",
+            "default": ""
+        }
+    },
 
-  "tray": {
-    "icon-size": 16,
-    "spacing": 2
-  },
+    "tray": {
+        "icon-size": 16,
+        "spacing": 2
+    },
 
-  "clock": {
-    "timezone": "Asia/Manila",
-    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
-    "format": "{:%a-%d 󰃰 %I:%M %p}",
-    "interval": 60
-  },
+    "clock": {
+        "timezone": "Asia/Manila",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+        "format": "{:%a-%d 󰃰 %I:%M %p}",
+        "interval": 60
+    },
 
   // "network": {
   //   "format-wifi": "{icon}",
@@ -47,50 +47,49 @@
   // },
 
   "cpu": {
-    "interval": 10,
-    "format": " {usage}%"
+      "interval": 10,
+      "format": " {usage}%"
     // "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"]
   },
 
   "backlight": {
-	"states": {
-		"max": 100
-	},
+      "states": {
+          "max": 100
+      },
         // "device": "acpi_video1",
-        "format": "{icon} {percent}%",
-        "format-icons": ["󱩎", "󱩏", "󱩑", "󱩒", "󱩔", "󰛨"]
-    },
+        "format": "{icon}",
+        "format-icons": ["󱩎", "󱩏", "󱩑", "󱩒", "󱩔", "󰛨"],
+        "tooltip-format": "{percent}%"
+  },
 
   "battery": {
-        "states": {
+      "interval": 5,
+      "states": {
             //"full": 100,
             "warning": 30,
             "critical": 15
-        },
-        "format": "{icon} {capacity}%",
-        //"format-full": "{icon} {capacity}%",
-        "format-charging": "{capacity}%",
-        // "format-good": "", // An empty format will hide the module
-        // "format-full": "",
-        "format-icons": ["", "", "", "", ""],
-	"tooltip-format": "{capacity}%"
-
-    },
+      },
+      "format": "{icon} {capacity}%",
+      "format-charging": " {capacity}%",
+      "format-icons": ["", "", "", "", ""],
+      "tooltip-format": "{capacity}%"
+  },
 
   "memory": {
-    "interval": 15,
-    "format": " {used:0.1f}G/{total:0.1f}G"
+      "interval": 15,
+      "format": " {used:0.1f}G/{total:0.1f}G"
   },
 
   "pulseaudio": {
-    "format": "{icon} {volume}%",
-    "format-muted": "",
-    "format-icons": {
-      "headphone": "",
-      "headset": "",
-      "default": ["", "", ""]
-    },
-    "on-click": "pavucontrol"
+      "format": "{icon}",
+      "format-muted": "",
+      "format-icons": {
+          "headphone": "",
+          "headset": "",
+          "default": ["", "", ""]
+      },
+      "tooltip-format": "{volume}%",
+      "on-click": "pavucontrol"
   },
 
   // "custom/power": {
@@ -100,10 +99,10 @@
   // },
 
   "custom/docker": {
-    "format": "{}",
-    "return-type": "json",
-    "interval": 30,
-    "exec": "$(pwd)/scripts/docker-stats/docker-stats",
-    "tooltip": true
+      "format": "{}",
+      "return-type": "json",
+      "interval": 30,
+      "exec": "$(pwd)/scripts/docker-stats/docker-stats",
+      "tooltip": true
   }
 }
